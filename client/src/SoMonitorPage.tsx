@@ -21,8 +21,11 @@ import {
 
 import './so-monitor.css';
 
+/* Default date window the page opens with: the last 12 months up to today.
+   Change DEFAULT_RANGE_MONTHS to widen/narrow it (e.g. -6 for six months). */
+const DEFAULT_RANGE_MONTHS = 12;
 const TODAY = todayIso();
-const RANGE_START = shiftMonths(TODAY, -1);
+const RANGE_START = shiftMonths(TODAY, -DEFAULT_RANGE_MONTHS);
 const RANGE_END = TODAY;
 /* Wide bounds used when no date window is committed ("show all dates"). */
 const NO_WINDOW = { lo: '0000-01-01', hi: '9999-12-31' };

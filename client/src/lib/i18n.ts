@@ -114,7 +114,7 @@ const COPY: Record<SoLang, SoCopyBase> = {
     changedAt: '变更时间',
     close: '关闭',
     emptyTitle: '没有符合条件的订单',
-    emptyBody: '当前月份没有变更记录。可查看全部变更日期，或调整关键词、买家与变更类型。',
+    emptyBody: '所选时间范围内没有变更记录。可查看全部变更日期，或调整关键词、买家与变更类型。',
     showAllDates: '查看全部变更日期',
     loading: '正在加载变更数据…',
     loadError: '变更数据加载失败',

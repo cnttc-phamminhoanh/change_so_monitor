@@ -109,7 +109,8 @@ this server must stay read-only.
   values reach `useSoMonitorData(from, to)`, whose effect
   `[from, to, reloadToken]` is the only DB-query trigger. Identical ranges are
   not re-queried.
-- Other query triggers: initial mount (default = last month → today),
+- Other query triggers: initial mount (default = last 12 months → today,
+  `DEFAULT_RANGE_MONTHS` in `SoMonitorPage.tsx`),
   `resetFilters` (back to defaults), `showAllDates` (commits empty strings →
   request without params → full read), and the error-state Retry button.
 - Text search and the buyer select filter **client-side only** (the dataset is
